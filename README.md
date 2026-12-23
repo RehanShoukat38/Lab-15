@@ -1,6 +1,6 @@
 # BugTracker — Full Stack Web Development (Lab 15)
 
-![CI/CD Pipeline](https://github.com/student/lab15-bugtracker/actions/workflows/ci.yml/badge.svg)
+![CI/CD Pipeline](https://github.com/RehanShoukat38/Lab-15/actions/workflows/ci.yml/badge.svg)
 
 A full-stack **Bug Tracker** application built with **Node.js + Express** (backend) and **React + Vite + React Router** (frontend), following Agile Scrum practices and automated CI/CD with GitHub Actions.
 
